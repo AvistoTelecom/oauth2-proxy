@@ -311,7 +311,9 @@ type OIDCOptions struct {
 	GroupsClaim string `yaml:"groupsClaim,omitempty"`
 	// UserIDClaim indicates which claim contains the user ID
 	// default set to 'email'
-	UserIDClaim string `yaml:"userIDClaim,omitempty"`
+	UserIDClaim  string `yaml:"userIDClaim,omitempty"`
+	NameClaim    string `yaml:"nameClaim,omitempty"`
+	ObjecIDClaim string `yaml:"objectIDClaim,omitempty"`
 	// AudienceClaim allows to define any claim that is verified against the client id
 	// By default `aud` claim is used for verification.
 	AudienceClaims []string `yaml:"audienceClaims,omitempty"`
